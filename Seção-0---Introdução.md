@@ -1,4 +1,4 @@
-# Seção 0 - Introdução - Instalação do Python e bibliotecas
+Instalação do Python e bibliotecas
 
 Pyhton é uma linguagem de programação com muitas aplicações devido as bibliotecas criadas pela comunidade. Para instalar Python entre no link, Download Python | Python.org, sempre instale a versão mais recente do programa.
 Para instalar as bibliotecas no seu computador existem dois modos, instalar usando o terminal ou instalar colocando as pastas da biblioteca no mesmo domínio dos seus códigos.  
