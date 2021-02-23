@@ -4,9 +4,20 @@
 
 Para instalar o Python no Arch Linux, basta usar o gerenciador de pacotes nativo que disponibiliza o Python, constantemente atualizada pela comunidade.
 
-`# pacman -Syu python`
+` # pacman -Syu python `
 
-O # indica que o comando precisa ser usado com privilégios de root
+O # indica que o comando precisa ser usado com privilégios de root ou sudo.
+
+## Instalando OpenCV usando pip
+
+Para instalar o OpenCV instalaremos através da biblioteca Caer usando o pip, gerenciador de pacotes do python, basta ter o Python instalado e atualizado.
+
+Para isso você irá usar o terminal do computador para usar o pip.
+
+` $ pip install --upgrade caer `
+
+Facultativamente você pode instalar apenas o OpenCv sem as bibliotecas complementares do caer, mas não recomendamos, pois o Caer possui o OpenCV e suas dependências já embutido, entre outras funcionalidades que possam vir a ser util em outros projetos.
+
 <!--- Python é uma linguagem de programação com muitas aplicações devido as bibliotecas criadas pela comunidade. Para instalar Python entre no link, Download Python | Python.org, sempre instale a versão mais recente do programa.
 Para instalar as bibliotecas no seu computador existem dois modos, instalar usando o terminal ou instalar colocando as pastas da biblioteca no mesmo domínio dos seus códigos.  
 
