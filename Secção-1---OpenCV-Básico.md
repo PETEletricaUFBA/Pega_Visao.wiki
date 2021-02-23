@@ -1,4 +1,3 @@
-# Secção 1
 ## Episódio 1 - Leitura de imagens e vídeos
 
 A leitura de imagens e vídeos com a biblioteca Open CV é feita através das funções `cv2.imread('arquivo de imagem')` e `cv2.VideroCapture('arquivo de vídeo')`. Para garantir que a mídia seja encontrada, o seu respectivo arquivo deve ter o caminho especificado.
