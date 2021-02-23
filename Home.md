@@ -8,7 +8,7 @@ A ideia do projeto é desenvolver um sistema com NodeMCU capaz de identificar fa
 
 1. O ESP e como programá-lo;
 2. OpenCV ;
-    1. [Seção 2.0 - Introdução](https://github.com/PETEletricaUFBA/Pega_Visao/wiki/Seção-0-Introdução);
-    1. [Seção 2.1 - OpenCV Básico](https://github.com/PETEletricaUFBA/Pega_Visao/wiki/Sec%C3%A7%C3%A3o-1---OpenCV-B%C3%A1sico);
+    1. [Seção 2.0 - Introdução](https://github.com/PETEletricaUFBA/Pega_Visao/wiki/Se%C3%A7%C3%A3o-0---Introdu%C3%A7%C3%A3o);
+    1. [Seção 2.1 - OpenCV Básico](https://github.com/PETEletricaUFBA/Pega_Visao/wiki/Se%C3%A7%C3%A3o-1---OpenCV-B%C3%A1sico);
 3. Integração do OpenCV ao ESP;
 4. Confecção do produto onde explicaremos passo a passo a construção do nosso projeto.
