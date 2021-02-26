@@ -1,4 +1,4 @@
-#Instalação do Python e bibliotecas
+# Instalação do Python e bibliotecas
 
 ## Instalando Python no Arch Linux (usando pacman)
 
