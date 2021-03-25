@@ -27,7 +27,7 @@ lab_bgr = cv.cvtColor(lab, cv.COLOR_LAB2BGR)
 cv.imshow(winname='LAB para BGR', mat=lab_bgr)
 ```
 
-## **Canais de cores**
+## Episódio 2 - Canais de cores
 
 Imagens em BGR possuem três canais de cores, uma para a cor azul (“blue”), uma para a cor verde (“green”) e uma outra para a cor vermelha (“red”). Utilizando OpenCv esses três canais podem ser separados e visualizados individualmente. Para realizar essa separação pode-se usar a função split(), que é responsável por separar os canais.
 
@@ -78,7 +78,7 @@ cv.imshow('Red', red)
 
 > Ao mesclar esses três resultados, você obterá a imagem original novamente.
 
-## Episódio 2 - Suavização e desfoque
+## Episódio 3 - Suavização e desfoque
 
 Em alguns casos, a câmera, os sensores e as circunstâncias em que o ambiente se encontra, podem causar ruído na imagem, fazendo-se assim, necessário suavizá-la e/ou reduzir o ruído.
 (Um método de desfoque muito conhecido e usado é o Gaussiano, apesar de não ser completo.)
@@ -128,7 +128,7 @@ cv.imshow('Bilateral’, bilateral)
 
 > Os parâmetros são a imagem, o diâmetro da vizinhança do pixel (não mais o tamanho do kernel como nos outros métodos) e um outro número, sigma, que indica a distância dos pixels da vizinhança que serão levadas em conta no cálculo do desfoque
 
-## Episódio 3 - Operadores bit a bit
+## Episódio 4 - Operadores bit a bit
 
 Os operadores funcionam de maneira binária, se um pixel tiver o valor 0 ele é desligado se tiver o valor 1, ele é ligado. Existem 4 operadores básicos: and, or, xor e not. Eles são muito usados no processamento de imagens, principalmente quando se está trabalhando com máscara.
 
@@ -183,7 +183,7 @@ bitwise_not = cv.bitwise_not(src=circle)
 cv.imshow(winname='Circle NOT', mat=bitwise_not)
 ```
 
-## Episódio 4 - Mascaramento
+## Episódio 5 - Mascaramento
 
 Nas operações de Mascaramento(Masking - do inglês), o valor de cada pixel de uma imagem é recalculado com base em uma determinada matriz de máscara, isto é conhecido como o Kernel. O mascaramento é conhecido como filtragem. Em termos simples, uma máscara nos permite focar apenas nas porções da imagem que nos interessam.
 No nosso exemplo utilizaremos as operações bit a bit para realizar um mascaramento. Realizaremos novamente o processo inicial para criar formas geométricas em imagens vazias e criaremos uma forma que será utilizada no nosso mascaramento. Também carregamos uma imagem, será nela que aplicamos o mascaramento:
@@ -218,7 +218,7 @@ masked = cv.bitwise_and(src1=img, src2=img, mask=weird_shape)
 cv.imshow(winname='Imagem Mascarada com o Mascaramento', mat=masked)
 ```
 
-## Episódio 5 - Histogramas
+## Episódio 6 - Histogramas
 
 Histogramas são contagens de dados coletados e organizados em um conjunto de caixas pré-definidas. Com um histograma podemos visualizar as intensidades das cores de nossa imagem, mas também explorar outras características da imagem que queremos medir (isto é, gradientes, direções, etc.). O histograma é um gráfico, no qual o eixo x representa a intensidade do pixel e o eixo y representa a quantidade.
 
@@ -273,7 +273,7 @@ plt.show()
 cv.waitKey(0)
 ```
 
-## Episódio 6 - Thresholding/Binarização
+## Episódio 7 - Thresholding/Binarização
 
 O thresholding é o método mais simples de segmentar as imagens. A partir de uma imagem em escala de cinza, o thresholding pode ser usado para criar imagens binárias. Para cada pixel, é aplicado o mesmo valor limite. Se o valor do pixel for menor que o limite, ele é ajustado para 0, caso contrário, é ajustado para um valor máximo. A função cv.threshold é utilizada para aplicar o threshold. O primeiro argumento é a imagem de origem, que deve ser uma imagem em escala de cinza.
 
@@ -308,7 +308,7 @@ adaptive_thresh = cv.adaptiveThreshold(src=gray, maxValue=255, adaptiveMethod=cv
 cv.imshow(winname='Thresholding Adaptativo', mat=adaptive_thresh)
 ```
 
-## Episódio 7 - Detecção de Borda
+## Episódio 8 - Detecção de Borda
 
 A detecção de borda, ou “Edge Detection”, é uma técnica de processamento de imagem e visão computacional para determinar pontos de uma imagem digital em que a intensidade luminosa muda repentinamente. Mudanças repentinas em imagens geralmente refletem eventos importantes no cenário, como a descontinuação da profundidade (transição entre o objeto e o fundo), descontinuação da orientação da superfície, mudança das propriedades do material ou variações na iluminação da cena.
 
