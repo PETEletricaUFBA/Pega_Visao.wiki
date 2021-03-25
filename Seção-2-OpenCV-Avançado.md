@@ -357,6 +357,7 @@ cv.imshow(winname='Canny', mat=canny)
 
 cv.waitKey(0)
 ```
+[Pagina Inicial](https://github.com/PETEletricaUFBA/Pega_Visao/wiki)
 
 ## Referências
 
